@@ -1,5 +1,3 @@
-## Getting Started
-
 Enable the extension (do this once in each database where you want to use it)
 
 ```tsql
